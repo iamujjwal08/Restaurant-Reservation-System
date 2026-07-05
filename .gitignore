@@ -1,0 +1,21 @@
+# Backend
+Backend/node_modules/
+
+# Frontend
+frontend/node_modules/
+
+# Root node_modules
+node_modules/
+
+# Environment files
+Backend/config/config.env
+.env
+
+# Build files
+frontend/dist/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
